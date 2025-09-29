@@ -1,0 +1,166 @@
+.sales-overview {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(44, 85, 48, 0.1);
+}
+
+.sales-overview .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.sales-overview .section-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c5530;
+}
+
+.stats-summary {
+  display: flex;
+  gap: 24px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2c5530;
+}
+
+.stat-value.warning {
+  color: #f59e0b;
+}
+
+.sales-table {
+  overflow-x: auto;
+}
+
+.sales-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.sales-table th {
+  background: #f8f9fa;
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #2c5530;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.sales-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: middle;
+}
+
+.sales-table tr:hover {
+  background: #f8f9fa;
+}
+
+.customer-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.product-name {
+  color: #666;
+  font-size: 13px;
+}
+
+.quantity {
+  font-weight: 600;
+  color: #2c5530;
+}
+
+.amount {
+  font-weight: 600;
+  color: #2c5530;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.completed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.date {
+  color: #666;
+  font-size: 13px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .stats-summary {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .stat-item {
+    min-width: 80px;
+  }
+
+  .sales-table {
+    font-size: 12px;
+  }
+
+  .sales-table th,
+  .sales-table td {
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sales-overview {
+    padding: 16px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .stats-summary {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .sales-table th,
+  .sales-table td {
+    padding: 6px 8px;
+  }
+}

@@ -1,0 +1,75 @@
+export const productsData = [
+  {
+    id: 1,
+    name: "Premium Bull Hide A-Grade",
+    category: "Bull Hide",
+    grade: "A",
+    price: 300,
+    stock: 45,
+    description: "Highest quality bull hide for premium leather products",
+    supplier: "Addis Ababa Tannery",
+    dateAdded: "2025-01-15",
+    status: "Active",
+  },
+  {
+    id: 2,
+    name: "Standard Bull Horn Set",
+    category: "Bull Horn",
+    grade: "B",
+    price: 150,
+    stock: 78,
+    description: "Standard quality bull horns for decorative purposes",
+    supplier: "Dire Dawa Suppliers",
+    dateAdded: "2025-01-12",
+    status: "Active",
+  },
+  {
+    id: 3,
+    name: "Economy Bull Skin",
+    category: "Bull Skin",
+    grade: "C",
+    price: 120,
+    stock: 120,
+    description: "Economy grade bull skin for general use",
+    supplier: "Hawassa Tannery",
+    dateAdded: "2025-01-10",
+    status: "Active",
+  },
+  {
+    id: 4,
+    name: "Premium Bull Hide B-Grade",
+    category: "Bull Hide",
+    grade: "B",
+    price: 250,
+    stock: 32,
+    description: "High quality bull hide with minor imperfections",
+    supplier: "Addis Ababa Tannery",
+    dateAdded: "2025-01-08",
+    status: "Active",
+  },
+  {
+    id: 5,
+    name: "Decorative Bull Horns",
+    category: "Bull Horn",
+    grade: "A",
+    price: 200,
+    stock: 25,
+    description: "Premium decorative bull horns for luxury items",
+    supplier: "Gondar Crafts",
+    dateAdded: "2025-01-05",
+    status: "Active",
+  },
+];
+
+export const productStats = {
+  totalProducts: productsData.length,
+  totalStock: productsData.reduce((sum, product) => sum + product.stock, 0),
+  totalValue: productsData.reduce(
+    (sum, product) => sum + product.price * product.stock,
+    0
+  ),
+  averagePrice:
+    productsData.reduce((sum, product) => sum + product.price, 0) /
+    productsData.length,
+  lowStockProducts: productsData.filter((product) => product.stock < 50).length,
+};
